@@ -12,3 +12,4 @@ SSH
 Itt rakok egy linket a jegyzethez!!
 
 https://drive.google.com/file/d/1I4Z5AFpUikkZdyzg6mdCcu9slUfTB_Yo/view?usp=sharing
+https://drive.google.com/drive/folders/1cqUGtEeR8P5wVGvHIUsYJL2k-SA_9sbT?usp=drive_link
